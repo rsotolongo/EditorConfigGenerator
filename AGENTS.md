@@ -56,7 +56,7 @@ The repo-root `.editorconfig` is both generator output and the config this proje
 3. Copy the generated file over the root `.editorconfig` (the file is generator output; do not hand-edit it). The first 74 lines come from `Constants.OutputFileHeader`.
 4. Rebuild normally.
 
-`Constants.OutputFileFooter` (the generated-code section and the `*Controller.cs` override) is appended to the output. It must stay last in the file.
+`Constants.OutputFileFooter` (the generated-code section, the controller and model `CA1515` overrides, and the test `CS1591` override) is appended to the output. It must stay last in the file.
 
 ## Conventions
 

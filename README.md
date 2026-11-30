@@ -33,7 +33,7 @@ All three lists live in [Constants.cs](EditorConfigGenerator/Constants.cs). Edit
 1. `Constants.OutputFileHeader`: general settings (`charset = utf-8`, indentation) and the style, formatting and naming options.
 2. One `# Rules from assembly: ...` section per analyzer assembly. Each rule gets a comment with its title and a `dotnet_diagnostic.<ID>.severity` line.
 
-3. `Constants.OutputFileFooter`: the closing section, with the generated-code settings and the override for `*Controller.cs` files.
+3. `Constants.OutputFileFooter`: the closing section: generated-code settings, `CA1515` overrides for controllers and models, and a `CS1591` override for tests.
 
 Files are stored as UTF-8 without a byte order mark: the header sets `charset = utf-8`, rule `SX1412` is `error` and its opposite `SA1412` is `none`.
 
